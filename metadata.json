@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Freight & Cold-Chain Infrastructure",
+  "description": "Enterprise B2B freight forwarding, temperature-controlled corridor management, and bonded customs clearance infrastructure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
